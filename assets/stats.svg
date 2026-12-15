@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="280" viewBox="0 0 600 280" role="img" aria-label="GitHub stats: 60 contributions in the last year, 15 active days">
+<title>GitHub stats: 60 contributions in the last year, 15 active days</title>
+<style>.sans{font-family:'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','Helvetica Neue',Arial,sans-serif}.mono{font-family:'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,'Microsoft YaHei','Noto Sans Mono CJK SC',monospace}.row{animation:in .6s ease-out both}@keyframes in{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:none}}
+.spin{transform-origin:140px 160px;animation:spin 24s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}</style>
+<defs>
+<linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1426"/><stop offset="1" stop-color="#170f30"/></linearGradient>
+<linearGradient id="pbd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6fb5" stop-opacity=".8"/><stop offset=".5" stop-color="#a78bfa" stop-opacity=".3"/><stop offset="1" stop-color="#6ef2c3" stop-opacity=".6"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff6fb5"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#6ef2c3"/></linearGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1" y="1" width="598" height="278" rx="18" fill="url(#pbg)" stroke="url(#pbd)" stroke-width="1.5"/>
+<text x="28" y="44" class="sans" font-size="18" font-weight="700" fill="#e6edf3">GitHub 数据 <tspan class="mono" font-size="13" font-weight="400" fill="#6b7489">· Stats</tspan></text>
+<circle cx="140" cy="160" r="70" fill="none" stroke="#262c44" stroke-width="14"/>
+<circle cx="140" cy="160" r="70" fill="none" stroke="url(#acc)" stroke-width="14" stroke-opacity=".85" filter="url(#glow)"/>
+<circle class="spin" cx="140" cy="160" r="86" fill="none" stroke="#a78bfa" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="2 8"/>
+<text x="140" y="162" text-anchor="middle" class="mono" font-size="36" font-weight="700" fill="#e6edf3">15</text>
+<text x="140" y="186" text-anchor="middle" class="sans" font-size="13" fill="#aab4c3">活跃天数</text>
+<text x="140" y="202" text-anchor="middle" class="mono" font-size="10" fill="#6b7489">active days</text>
+<g class="row" style="animation-delay:0.15s"><circle cx="272" cy="87" r="4.5" fill="#ff6fb5"/><text x="286" y="92" class="sans" font-size="14" fill="#c9d1d9">过去一年贡献 <tspan font-size="11" fill="#6b7489">Contributions</tspan></text><text x="572" y="92" text-anchor="end" class="mono" font-size="16" font-weight="700" fill="#ff6fb5">60</text></g>
+<g class="row" style="animation-delay:0.25s"><circle cx="272" cy="118" r="4.5" fill="#a78bfa"/><text x="286" y="123" class="sans" font-size="14" fill="#c9d1d9">最长连续 <tspan font-size="11" fill="#6b7489">Longest streak</tspan></text><text x="572" y="123" text-anchor="end" class="mono" font-size="16" font-weight="700" fill="#a78bfa">2 天</text></g>
+<g class="row" style="animation-delay:0.35s"><circle cx="272" cy="149" r="4.5" fill="#6ef2c3"/><text x="286" y="154" class="sans" font-size="14" fill="#c9d1d9">单周峰值 <tspan font-size="11" fill="#6b7489">Peak week</tspan></text><text x="572" y="154" text-anchor="end" class="mono" font-size="16" font-weight="700" fill="#6ef2c3">16</text></g>
+<g class="row" style="animation-delay:0.45000000000000007s"><circle cx="272" cy="180" r="4.5" fill="#67e8f9"/><text x="286" y="185" class="sans" font-size="14" fill="#c9d1d9">公开原创仓库 <tspan font-size="11" fill="#6b7489">Public repos</tspan></text><text x="572" y="185" text-anchor="end" class="mono" font-size="16" font-weight="700" fill="#67e8f9">5</text></g>
+<g class="row" style="animation-delay:0.55s"><circle cx="272" cy="211" r="4.5" fill="#fbbf24"/><text x="286" y="216" class="sans" font-size="14" fill="#c9d1d9">开源许可项目 <tspan font-size="11" fill="#6b7489">Licensed</tspan></text><text x="572" y="216" text-anchor="end" class="mono" font-size="16" font-weight="700" fill="#fbbf24">4</text></g>
+<g class="row" style="animation-delay:0.65s"><circle cx="272" cy="242" r="4.5" fill="#aab4c3"/><text x="286" y="247" class="sans" font-size="14" fill="#c9d1d9">加入 GitHub <tspan font-size="11" fill="#6b7489">Since</tspan></text><text x="572" y="247" text-anchor="end" class="mono" font-size="16" font-weight="700" fill="#aab4c3">2025-11</text></g>
+<text x="572" y="266" text-anchor="end" class="mono" font-size="10" fill="#6b7489">updated 2026-12-15 · public data</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Thanks for stopping by">
+<title>Thanks for stopping by</title>
+<style>.sans{font-family:'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','Helvetica Neue',Arial,sans-serif}.mono{font-family:'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,'Microsoft YaHei','Noto Sans Mono CJK SC',monospace}.w1{animation:flow 14s linear infinite}.w2{animation:flow 20s linear infinite reverse}.w3{animation:flow 10s linear infinite}
+@keyframes flow{from{transform:translateX(0)}to{transform:translateX(-1200px)}}</style>
+<defs><linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff6fb5"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#6ef2c3"/></linearGradient>
+<clipPath id="fr"><rect width="1200" height="150" rx="24"/></clipPath></defs>
+<g clip-path="url(#fr)">
+<rect width="1200" height="150" fill="#0b0d1a"/>
+<path class="w1" d="M0,92 Q75,76 150,92 T300,92 T450,92 T600,92 T750,92 T900,92 T1050,92 T1200,92 T1350,92 T1500,92 T1650,92 T1800,92 T1950,92 T2100,92 T2250,92 T2400,92 L2400,150 L0,150 Z" fill="url(#w)" opacity=".22"/>
+<path class="w2" d="M0,106 Q100,94 200,106 T400,106 T600,106 T800,106 T1000,106 T1200,106 T1400,106 T1600,106 T1800,106 T2000,106 T2200,106 T2400,106 L2400,150 L0,150 Z" fill="url(#w)" opacity=".35"/>
+<path class="w3" d="M0,122 Q60,114 120,122 T240,122 T360,122 T480,122 T600,122 T720,122 T840,122 T960,122 T1080,122 T1200,122 T1320,122 T1440,122 T1560,122 T1680,122 T1800,122 T1920,122 T2040,122 T2160,122 T2280,122 T2400,122 L2400,150 L0,150 Z" fill="url(#w)" opacity=".55"/>
+</g>
+<text x="600" y="52" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#e6edf3">感谢来访 <tspan fill="#ff6fb5">✦</tspan> Thanks for stopping by</text>
+<text x="600" y="80" text-anchor="middle" class="mono" font-size="13" fill="#aab4c3">Build once, let agents run forever.</text>
+</svg>

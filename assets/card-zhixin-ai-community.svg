@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="zhixin-ai-community — 智心AI Community：MIT 开源的 AI 内容创作、多平台发布与 MCP 自动化工作台，支持本地运行和私有化部署。">
+<title>zhixin-ai-community — 智心AI Community：MIT 开源的 AI 内容创作、多平台发布与 MCP 自动化工作台，支持本地运行和私有化部署。</title>
+<style>.sans{font-family:'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','Helvetica Neue',Arial,sans-serif}.mono{font-family:'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,'Microsoft YaHei','Noto Sans Mono CJK SC',monospace}.glow{animation:breathe 6s ease-in-out infinite}@keyframes breathe{0%,100%{opacity:.7}50%{opacity:1}}
+.shine{animation:shine 7s ease-in-out infinite}@keyframes shine{0%,60%{transform:translateX(0) skewX(-20deg)}100%{transform:translateX(1600px) skewX(-20deg)}}
+.pop{animation:pop .7s ease-out both}@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}</style>
+<defs>
+<linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1426"/><stop offset="1" stop-color="#1a1235"/></linearGradient>
+<linearGradient id="cbd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6fb5" stop-opacity=".9"/><stop offset=".6" stop-color="#a78bfa" stop-opacity=".35"/><stop offset="1" stop-color="#ff6fb5" stop-opacity=".15"/></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<clipPath id="fr"><rect x="1" y="1" width="1198" height="228" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#fr)">
+<rect width="1200" height="230" fill="url(#cbg)"/>
+<circle class="glow" cx="1140" cy="20" r="140" fill="#ff6fb5" fill-opacity=".28" filter="url(#blur)"/>
+<rect class="shine" x="-200" y="0" width="120" height="230" fill="#fff" fill-opacity=".035" transform="skewX(-20)"/>
+</g>
+<rect x="1" y="1" width="1198" height="228" rx="18" fill="none" stroke="url(#cbd)" stroke-width="1.5"/>
+<rect x="28" y="26" width="46" height="46" rx="13" fill="#ff6fb5" fill-opacity=".14" stroke="#ff6fb5" stroke-opacity=".7"/>
+<text x="51" y="57" text-anchor="middle" class="sans" font-size="23" font-weight="700" fill="#ff6fb5">智</text>
+<text x="90" y="42" class="mono" font-size="12" fill="#6b7489">mili-xi /</text>
+<text x="90" y="66" class="sans" font-size="25" font-weight="700" fill="#e6edf3">zhixin-ai-community</text>
+<rect x="1031" y="28" width="141" height="26" rx="13" fill="#ff6fb5" fill-opacity=".14" stroke="#ff6fb5" stroke-opacity=".6"/>
+<text x="1101.5" y="45" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#ff6fb5">MIT · OPEN SOURCE</text>
+<text x="30" y="112" class="sans" font-size="17" fill="#d0d7de">智心AI Community：MIT 开源的 AI 内容创作、多平台发布</text><text x="30" y="140" class="sans" font-size="17" fill="#d0d7de">与 MCP 自动化工作台，支持本地运行和私有化部署。</text>
+<text x="30" y="168" class="sans" font-size="13.5" fill="#6b7489">Open-source AI content studio · multi-platform publishing · MCP automation · self-hostable</text>
+<circle cx="36" cy="196" r="6" fill="#f1e05a"/><text x="48" y="201" class="sans" font-size="13" fill="#aab4c3">JavaScript</text><circle cx="143" cy="196" r="6" fill="#3572A5"/><text x="155" y="201" class="sans" font-size="13" fill="#aab4c3">Python</text><circle cx="221" cy="196" r="6" fill="#3178c6"/><text x="233" y="201" class="sans" font-size="13" fill="#aab4c3">TypeScript</text><g class="pop" style="animation-delay:0.2s"><rect x="770" y="70" width="192" height="52" rx="12" fill="#ff6fb5" fill-opacity=".08" stroke="#ff6fb5" stroke-opacity=".45"/><circle cx="790" cy="96" r="5" fill="#ff6fb5"/><text x="804" y="93" class="sans" font-size="15" font-weight="600" fill="#e6edf3">AI 内容创作</text><text x="804" y="110" class="mono" font-size="11" fill="#6b7489">Content Studio</text></g><g class="pop" style="animation-delay:0.32s"><rect x="975" y="70" width="192" height="52" rx="12" fill="#a78bfa" fill-opacity=".08" stroke="#a78bfa" stroke-opacity=".45"/><circle cx="995" cy="96" r="5" fill="#a78bfa"/><text x="1009" y="93" class="sans" font-size="15" font-weight="600" fill="#e6edf3">多平台发布</text><text x="1009" y="110" class="mono" font-size="11" fill="#6b7489">Multi-platform</text></g><g class="pop" style="animation-delay:0.44s"><rect x="770" y="134" width="192" height="52" rx="12" fill="#6ef2c3" fill-opacity=".08" stroke="#6ef2c3" stroke-opacity=".45"/><circle cx="790" cy="160" r="5" fill="#6ef2c3"/><text x="804" y="157" class="sans" font-size="15" font-weight="600" fill="#e6edf3">MCP 自动化</text><text x="804" y="174" class="mono" font-size="11" fill="#6b7489">MCP Automation</text></g><g class="pop" style="animation-delay:0.56s"><rect x="975" y="134" width="192" height="52" rx="12" fill="#67e8f9" fill-opacity=".08" stroke="#67e8f9" stroke-opacity=".45"/><circle cx="995" cy="160" r="5" fill="#67e8f9"/><text x="1009" y="157" class="sans" font-size="15" font-weight="600" fill="#e6edf3">私有化部署</text><text x="1009" y="174" class="mono" font-size="11" fill="#6b7489">Self-host</text></g>
+</svg>
